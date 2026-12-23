@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Anatomy of a limit: a condition creates a constraint, which reduces options, which changes the outcome">
+  <rect x="0" y="0" width="800" height="420" fill="#f7f5f0"/>
+  <text x="400" y="46" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f2a33">The anatomy of a limit</text>
+  <text x="400" y="74" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5866">A limit is not a feeling. It is a condition that narrows what you can actually do.</text>
+
+  <rect x="40" y="150" width="160" height="90" rx="10" fill="#dbe7ee" stroke="#4a7f9c" stroke-width="2"/>
+  <text x="120" y="186" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f2a33">Condition</text>
+  <text x="120" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">What is true of your</text>
+  <text x="120" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">situation right now</text>
+
+  <polygon points="212,185 232,195 212,205" fill="#4a5866"/>
+
+  <rect x="244" y="150" width="160" height="90" rx="10" fill="#e8e2d4" stroke="#9c8a5c" stroke-width="2"/>
+  <text x="324" y="186" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f2a33">Constraint</text>
+  <text x="324" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">The rule or shortage</text>
+  <text x="324" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">that condition imposes</text>
+
+  <polygon points="416,185 436,195 416,205" fill="#4a5866"/>
+
+  <rect x="448" y="150" width="160" height="90" rx="10" fill="#e6dcdc" stroke="#9c6a6a" stroke-width="2"/>
+  <text x="528" y="186" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f2a33">Fewer options</text>
+  <text x="528" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Paths you could have</text>
+  <text x="528" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">taken, now closed</text>
+
+  <polygon points="620,185 640,195 620,205" fill="#4a5866"/>
+
+  <rect x="652" y="150" width="108" height="90" rx="10" fill="#dce8dc" stroke="#5c8a5c" stroke-width="2"/>
+  <text x="706" y="186" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f2a33">Outcome</text>
+  <text x="706" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">What you can</text>
+  <text x="706" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">produce</text>
+
+  <rect x="40" y="290" width="720" height="96" rx="10" fill="#ffffff" stroke="#c9c4b8" stroke-width="1.5"/>
+  <text x="64" y="322" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2a33">Why it matters</text>
+  <text x="64" y="346" font-family="sans-serif" font-size="14" fill="#4a5866">You cannot fix a limit by working harder on the wrong link in the chain.</text>
+  <text x="64" y="368" font-family="sans-serif" font-size="14" fill="#4a5866">Most people try to change the outcome when the constraint, or the condition behind it, is the real target.</text>
+</svg>

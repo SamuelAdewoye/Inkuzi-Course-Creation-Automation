@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="Diagram of two limit sources: external conditions and internal choices, feeding each other in a loop">
+  <rect x="0" y="0" width="800" height="460" fill="#f7f5f0"/>
+  <text x="400" y="44" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f2a33">Two sources, one loop</text>
+  <text x="400" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5866">External limits are given to you. Internal limits are sustained by you. They talk to each other.</text>
+
+  <rect x="56" y="120" width="280" height="150" rx="12" fill="#dbe7ee" stroke="#4a7f9c" stroke-width="2"/>
+  <text x="196" y="152" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1f2a33">External limits</text>
+  <text x="196" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Geography · economy · institutions</text>
+  <text x="196" y="200" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">history · technology · culture</text>
+  <text x="196" y="220" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">biology · other people's choices</text>
+  <text x="196" y="248" text-anchor="middle" font-family="sans-serif" font-size="13" font-style="italic" fill="#4a7f9c">Not your fault. Still your situation.</text>
+
+  <rect x="464" y="120" width="280" height="150" rx="12" fill="#e8e2d4" stroke="#9c8a5c" stroke-width="2"/>
+  <text x="604" y="152" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1f2a33">Internal limits</text>
+  <text x="604" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Choices · words · habits · beliefs</text>
+  <text x="604" y="200" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">relationships · agreements</text>
+  <text x="604" y="220" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">actions, inaction, consequences</text>
+  <text x="604" y="248" text-anchor="middle" font-family="sans-serif" font-size="13" font-style="italic" fill="#9c8a5c">Your responsibility. Not all your fault.</text>
+
+  <path d="M340 165 C 390 130, 410 130, 460 165" fill="none" stroke="#9c6a6a" stroke-width="2.5"/>
+  <polygon points="458,158 472,166 456,172" fill="#9c6a6a"/>
+  <text x="400" y="126" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9c6a6a">conditions become expectations</text>
+
+  <path d="M460 225 C 410 260, 390 260, 340 225" fill="none" stroke="#9c6a6a" stroke-width="2.5"/>
+  <polygon points="342,218 328,226 344,232" fill="#9c6a6a"/>
+  <text x="400" y="276" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9c6a6a">choices reinforce conditions</text>
+
+  <rect x="56" y="330" width="688" height="96" rx="10" fill="#ffffff" stroke="#c9c4b8" stroke-width="1.5"/>
+  <text x="80" y="362" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2a33">The practical consequence</text>
+  <text x="80" y="386" font-family="sans-serif" font-size="14" fill="#4a5866">Blame the outside alone and you stay passive. Blame yourself alone and you stay ashamed.</text>
+  <text x="80" y="408" font-family="sans-serif" font-size="14" fill="#4a5866">Name both, then ask which link you can actually move first.</text>
+</svg>

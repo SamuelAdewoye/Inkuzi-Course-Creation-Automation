@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="Response matrix: accept what is fixed, challenge what is changeable, negotiate in between, and prioritise by cost">
+  <rect x="0" y="0" width="800" height="460" fill="#f7f5f0"/>
+  <text x="400" y="44" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f2a33">Choosing a response</text>
+  <text x="400" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5866">The same situation does not deserve the same response every time. Ask two questions first.</text>
+
+  <text x="400" y="112" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2a33">Can it change, given real effort and time?</text>
+
+  <rect x="120" y="140" width="270" height="110" rx="10" fill="#dce8dc" stroke="#5c8a5c" stroke-width="2"/>
+  <text x="255" y="176" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1f2a33">Challenge</text>
+  <text x="255" y="202" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Yes, changeable · high cost if kept</text>
+  <text x="255" y="224" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Act now. Build capacity, remove barriers.</text>
+
+  <rect x="410" y="140" width="270" height="110" rx="10" fill="#e8e2d4" stroke="#9c8a5c" stroke-width="2"/>
+  <text x="545" y="176" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1f2a33">Negotiate</text>
+  <text x="545" y="202" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Partly changeable · moderate cost</text>
+  <text x="545" y="224" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Work around, share, trade, reposition.</text>
+
+  <rect x="120" y="270" width="270" height="110" rx="10" fill="#dbe7ee" stroke="#4a7f9c" stroke-width="2"/>
+  <text x="255" y="306" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1f2a33">Accept (for now)</text>
+  <text x="255" y="332" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">No, fixed · low cost if kept</text>
+  <text x="255" y="354" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Stop spending energy on it. Revisit later.</text>
+
+  <rect x="410" y="270" width="270" height="110" rx="10" fill="#e6dcdc" stroke="#9c6a6a" stroke-width="2"/>
+  <text x="545" y="306" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1f2a33">Reduce dependence</text>
+  <text x="545" y="332" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Fixed but costly · you rely on it</text>
+  <text x="545" y="354" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Build an alternative so it binds less.</text>
+
+  <rect x="120" y="398" width="560" height="48" rx="8" fill="#ffffff" stroke="#c9c4b8" stroke-width="1.5"/>
+  <text x="400" y="428" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a5866">Acceptance is not passivity: it is refusing to pay for a fight you cannot win today.</text>
+</svg>

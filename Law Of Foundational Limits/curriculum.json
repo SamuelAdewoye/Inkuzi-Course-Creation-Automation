@@ -1,0 +1,84 @@
+{
+  "schema": "inkuzi.curriculum.v1",
+  "course": {
+    "title": "The Law of Foundational Limits",
+    "slug": "law-of-foundational-limits",
+    "description": "A study of the conditions, constraints and boundaries that shape human possibilities, determine the scope of individual agency, and influence the outcomes we can produce.",
+    "profile": "mastery_byte",
+    "language": "en",
+    "audience": "motivated adult, beginner to intermediate",
+    "pricing": { "model": "free", "currency": "USD", "price": 0 },
+    "status": "draft",
+    "author": "Samuel Adewoye",
+    "unitCount": 1,
+    "moduleCount": 4,
+    "lessonCount": 16,
+    "knowledgeCheckCount": 64,
+    "mindHackCount": 12,
+    "estimatedMinutes": 240
+  },
+  "unit": {
+    "title": "The Law of Foundational Limits",
+    "modules": [
+      {
+        "key": "m1",
+        "title": "Understanding Foundational Limits",
+        "purpose": "Build the vocabulary and the lens before judging anything.",
+        "lessons": [
+          { "key": "l1", "title": "What a Foundational Limit Is", "minutes": 15, "knowledgeCheck": 4, "mindHack": false, "media": ["media/limit-anatomy.svg"] },
+          { "key": "l2", "title": "Limits, Constraints, Boundaries, Obstacles", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] },
+          { "key": "l3", "title": "How Limits Shape Experience and Possibility", "minutes": 15, "knowledgeCheck": 4, "mindHack": false, "media": [] },
+          { "key": "l4", "title": "Why Some Limits Stay Invisible", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] }
+        ]
+      },
+      {
+        "key": "m2",
+        "title": "The Two Sources of Foundational Limits",
+        "purpose": "Locate limits honestly, without blame or denial.",
+        "lessons": [
+          { "key": "l5", "title": "External Limits: Conditions You Did Not Choose", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": ["media/two-sources.svg"] },
+          { "key": "l6", "title": "Internal Limits: Conditions You Keep Choosing", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] },
+          { "key": "l7", "title": "How Limits Form and Accumulate", "minutes": 15, "knowledgeCheck": 4, "mindHack": false, "media": ["media/limit-accumulation.svg"] },
+          { "key": "l8", "title": "From Temporary Limitation to Permanent Arrangement", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] }
+        ]
+      },
+      {
+        "key": "m3",
+        "title": "Interaction, Consequences, Assessment",
+        "purpose": "Understand the feedback loop, the cost, and how to diagnose.",
+        "lessons": [
+          { "key": "l9", "title": "When Circumstance Becomes Belief", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] },
+          { "key": "l10", "title": "Breaking Mutually Reinforcing Cycles", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] },
+          { "key": "l11", "title": "What Limits Cost You", "minutes": 15, "knowledgeCheck": 4, "mindHack": false, "media": [] },
+          { "key": "l12", "title": "Auditing Your Own Limits", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] }
+        ]
+      },
+      {
+        "key": "m4",
+        "title": "Response and Expansion",
+        "purpose": "Turn understanding into intervention and greater agency.",
+        "lessons": [
+          { "key": "l13", "title": "Accept, Negotiate, Challenge", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": ["media/response-matrix.svg"] },
+          { "key": "l14", "title": "Removing Self-Imposed Limits", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] },
+          { "key": "l15", "title": "Operating Within Constraints, Building Alternatives", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": [] },
+          { "key": "l16", "title": "Expanding the Boundaries of Possibility", "minutes": 15, "knowledgeCheck": 4, "mindHack": true, "media": ["media/possibility-expansion.svg"] }
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "profile": "mastery_byte",
+    "knowledgeChecks": "per lesson, 4 questions each, 4 options, exactly one correct",
+    "answerKeys": "assessment-keys.md (server-side only; never shipped with learner content)",
+    "moduleAssessments": 0,
+    "pcc": false,
+    "credentialEligible": false
+  },
+  "mediaTaxonomy": ["illustration", "diagram"],
+  "assumptions": [
+    "No invocation overrides were supplied, so mastery_byte defaults were used.",
+    "The topic's preliminary outline was mapped onto four modules rather than kept as eight sections.",
+    "No video, image or embed was included because no URL was verified live in this run; placeholders are forbidden.",
+    "No API credentials were available, so no CourseBrew draft was created; this pack is local only."
+  ]
+}

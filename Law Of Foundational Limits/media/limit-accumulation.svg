@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Diagram showing a single choice repeated many times hardening into a structure that is costly to reverse">
+  <rect x="0" y="0" width="800" height="440" fill="#f7f5f0"/>
+  <text x="400" y="44" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f2a33">How a limit accumulates</text>
+  <text x="400" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5866">Nothing dramatic happens. That is exactly the problem.</text>
+
+  <rect x="48" y="120" width="150" height="70" rx="8" fill="#dbe7ee" stroke="#4a7f9c" stroke-width="2"/>
+  <text x="123" y="150" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2a33">One choice</text>
+  <text x="123" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">Skipped practice, said yes again,</text>
+  <text x="123" y="186" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">took the easy option once</text>
+
+  <polygon points="210,150 228,159 210,168" fill="#4a5866"/>
+
+  <rect x="240" y="120" width="150" height="70" rx="8" fill="#d9e2e8" stroke="#4a7f9c" stroke-width="2"/>
+  <text x="315" y="150" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2a33">Repetition</text>
+  <text x="315" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">The same choice, made again</text>
+  <text x="315" y="186" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">because it worked last time</text>
+
+  <polygon points="402,150 420,159 402,168" fill="#4a5866"/>
+
+  <rect x="432" y="120" width="150" height="70" rx="8" fill="#e8e2d4" stroke="#9c8a5c" stroke-width="2"/>
+  <text x="507" y="150" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2a33">Habit</text>
+  <text x="507" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">The choice stops feeling like</text>
+  <text x="507" y="186" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">a choice at all</text>
+
+  <polygon points="594,150 612,159 594,168" fill="#4a5866"/>
+
+  <rect x="624" y="120" width="136" height="70" rx="8" fill="#e6dcdc" stroke="#9c6a6a" stroke-width="2"/>
+  <text x="692" y="150" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2a33">Structure</text>
+  <text x="692" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">Debt, skill gaps, a role,</text>
+  <text x="692" y="186" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">a reputation, a situation</text>
+
+  <path d="M692 200 L 692 250 L 123 250 L 123 200" fill="none" stroke="#9c6a6a" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <polygon points="116,204 123,190 130,204" fill="#9c6a6a"/>
+  <text x="407" y="274" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9c6a6a">the structure now feeds the choice: harder to say no, easier to repeat</text>
+
+  <rect x="48" y="306" width="712" height="104" rx="10" fill="#ffffff" stroke="#c9c4b8" stroke-width="1.5"/>
+  <text x="72" y="338" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2a33">The reversal rule</text>
+  <text x="72" y="362" font-family="sans-serif" font-size="14" fill="#4a5866">The cost of reversing a limit rises with every repetition that passes unchallenged.</text>
+  <text x="72" y="384" font-family="sans-serif" font-size="14" fill="#4a5866">Early intervention is not a slogan. It is arithmetic: fewer repetitions, cheaper change.</text>
+</svg>

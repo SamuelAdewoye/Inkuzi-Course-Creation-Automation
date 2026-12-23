@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Expanding possibility through three levers: capacity, access, and positioning">
+  <rect x="0" y="0" width="800" height="440" fill="#f7f5f0"/>
+  <text x="400" y="44" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f2a33">Expanding the boundary of possibility</text>
+  <text x="400" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5866">The boundary is not one wall. It is the edge of what you can do, reach, and be considered for.</text>
+
+  <ellipse cx="330" cy="250" rx="250" ry="130" fill="#eef1ec" stroke="#c9c4b8" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <ellipse cx="330" cy="250" rx="175" ry="90" fill="#e3e9e3" stroke="#5c8a5c" stroke-width="1.5"/>
+  <ellipse cx="330" cy="250" rx="95" ry="48" fill="#dce8dc" stroke="#5c8a5c" stroke-width="2"/>
+  <text x="330" y="245" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f2a33">Now</text>
+  <text x="330" y="266" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">what you can do today</text>
+
+  <text x="330" y="140" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5c8a5c">Capacity: skill, judgment, health, discipline</text>
+  <text x="330" y="330" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5c8a5c">Access: resources, relationships, information</text>
+  <text x="330" y="392" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5c8a5c">Positioning: where you stand in the systems around you</text>
+
+  <rect x="596" y="120" width="180" height="230" rx="10" fill="#ffffff" stroke="#c9c4b8" stroke-width="1.5"/>
+  <text x="686" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1f2a33">Three levers</text>
+  <text x="686" y="180" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">1. Build capacity</text>
+  <text x="686" y="202" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">2. Increase access</text>
+  <text x="686" y="224" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">3. Reposition yourself</text>
+  <text x="686" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">All three, or the</text>
+  <text x="686" y="276" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">boundary barely moves.</text>
+  <text x="686" y="310" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#9c8a5c">Guard what you gain:</text>
+  <text x="686" y="328" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#9c8a5c">don't recreate old limits.</text>
+
+  <text x="330" y="424" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4a5866">The boundary moves when capability, reach, and position change together.</text>
+</svg>
